@@ -151,7 +151,7 @@ function submitForm() {
   }
 
   setTimeout(() => {
-    window.open(`https://wa.me/2250153629682?text=${waMsg}`, '_blank');
+    window.open(`https://wa.me/2250172258803?text=${waMsg}`, '_blank');
   }, 1200);
 }
 
